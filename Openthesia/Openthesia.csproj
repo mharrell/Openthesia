@@ -8,6 +8,7 @@
     <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
     <ApplicationIcon>logo.ico</ApplicationIcon>
     <Platforms>AnyCPU;x64</Platforms>
+    <Platform>x64</Platform>
     <Configurations>Debug;Release</Configurations>
   </PropertyGroup>
 
